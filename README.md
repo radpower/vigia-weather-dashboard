@@ -34,7 +34,7 @@ Aplicação web instalável (**PWA**) para acompanhar avisos meteorológicos ofi
 ### Arquitetura Offline
 
 <p align="center">
-  <img src="./assets/sources-animated.svg" alt="Fontes de Dados IPMA, Open-Meteo, Windy, E-REDES e Service Worker Offline" width="100%" />
+  <img src="./assets/sources-v2.svg" alt="Fontes de Dados IPMA, Open-Meteo, Windy, E-REDES e Service Worker Offline" width="100%" />
 </p>
 
 <br />
