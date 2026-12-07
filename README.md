@@ -21,7 +21,12 @@ Aplicação web instalável (**PWA**) para acompanhar avisos meteorológicos ofi
 ### Interface ao Vivo
 
 <p align="center">
-  <img src="./assets/screenshot-dashboard.png" alt="Vigia — Painel Meteorológico ao Vivo (Figueira da Foz · IPMA)" width="100%" />
+  <img src="./assets/screenshot-dashboard.png?v=2" alt="Vigia — Painel Meteorológico ao Vivo (Figueira da Foz · IPMA)" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/screenshot-forecast.png" alt="Vigia — Previsão Horária, Avisos IPMA e Mapa" width="49%" />
+  <img src="./assets/screenshot-preparedness.png" alt="Vigia — Plano Pessoal e Preparação Offline" width="49%" />
 </p>
 
 <br />
