@@ -1,21 +1,51 @@
-# Vigia — painel meteorológico
+<p align="center">
+  <img src="./assets/hero-animated.svg" alt="Vigia — Painel Meteorológico & Preparação Offline" width="100%" />
+</p>
 
-Aplicação web instalável para acompanhar avisos meteorológicos, previsão horária, notícias e informação de preparação para emergências.
+<p align="center">
+  <samp>
+    <a href="#funcionalidades">funcionalidades</a> ·
+    <a href="#arquitetura-offline">arquitetura</a> ·
+    <a href="#executar">executar</a> ·
+    <a href="#limitações">limitações</a> ·
+    <a href="#english-summary">english</a>
+  </samp>
+</p>
 
-## Funcionalidades
+<br />
 
-- Avisos do IPMA e previsão por modelo do Open-Meteo.
-- Mapa interativo Windy e previsão horária.
-- Consulta de interrupções programadas da E-REDES.
-- Cache offline e plano pessoal guardado no dispositivo.
-- Notícias de fontes portuguesas e alerta sonoro com a página ativa.
+Aplicação web instalável (**PWA**) para acompanhar avisos meteorológicos oficiais em Portugal, previsão horária, mapa interativo, interrupções programadas da rede elétrica e preparação pessoal para emergências — com funcionamento offline.
 
-## Executar
+<br />
 
-Serve esta pasta com um servidor HTTP estático. Para instalação e funcionamento offline fora de localhost, utiliza HTTPS.
+### Arquitetura Offline
 
-## Limitações
+<p align="center">
+  <img src="./assets/sources-animated.svg" alt="Fontes de Dados IPMA, Open-Meteo, Windy, E-REDES e Service Worker Offline" width="100%" />
+</p>
+
+<br />
+
+### Funcionalidades
+
+- **Avisos IPMA & Open-Meteo:** alertas meteorológicos oficiais combinados com previsão horária por modelo.
+- **Mapa Interativo Windy:** visualização meteorológica em tempo real diretamente no painel.
+- **Interrupções E-REDES:** consulta de interrupções programadas da rede elétrica.
+- **Offline-First & Plano Pessoal:** cache via Service Worker e plano de emergência guardado localmente no dispositivo.
+- **Notícias & Alerta Sonoro:** acompanhamento de fontes portuguesas com alerta sonoro enquanto a página está ativa.
+
+### Executar
+
+Serve esta pasta com qualquer servidor HTTP estático (ex.: `npx serve .` ou `python -m http.server`). Para instalação como PWA e funcionamento offline fora de `localhost`, utiliza HTTPS.
+
+### Limitações
 
 A previsão e os avisos são dados de fontes externas, sujeitos a falhas e atualização em intervalos próprios. As interrupções programadas não mostram avarias não programadas. O alerta sonoro não funciona com a página fechada. O projeto não substitui os avisos oficiais.
 
 A versão pública utiliza coordenadas de referência da cidade da Figueira da Foz. As preferências e o plano pessoal são locais ao navegador.
+
+---
+
+### English Summary
+
+**Vigia** is an installable, offline-capable weather and emergency preparedness PWA built for Portugal. It combines official **IPMA** warnings, **Open-Meteo** hourly forecasts, an embedded **Windy** radar map, **E-REDES** scheduled power outage tracking, and a locally stored personal emergency checklist backed by a Service Worker cache.
