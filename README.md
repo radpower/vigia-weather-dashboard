@@ -4,6 +4,7 @@
 
 <p align="center">
   <samp>
+    <a href="https://radpower.github.io/vigia-weather-dashboard/"><strong>demo ao vivo ↗</strong></a> ·
     <a href="#funcionalidades">funcionalidades</a> ·
     <a href="#arquitetura-offline">arquitetura</a> ·
     <a href="#executar">executar</a> ·
