@@ -83,6 +83,14 @@
         <animate attributeName="stroke-dashoffset" values="220;0;0" keyTimes="0;0.5;1" dur="4.8s" repeatCount="indefinite"/>
       </path>
     </g>
+  
+
+    <svg x="564" y="48" width="72" height="72" viewBox="0 0 512 512">
+      <rect width="512" height="512" rx="112" fill="#172b2d" stroke="#c6ec9d" stroke-opacity="0.35" stroke-width="14"/>
+      <g fill="#c6ec9d" transform="translate(256 256)">
+        <path d="M-20-168h40l-4 120 82-87 29 29-87 82 120-4v40l-120-4 87 82-29 29-82-87 4 120h-40l4-120-82 87-29-29 87-82-120 4v-40l120 4-87-82 29-29 82 87z"/>
+      </g>
+    </svg>
   </g>
 
   <rect x="1" y="1" width="1198" height="318" rx="22" stroke="#34484A" stroke-width="1.2"/>

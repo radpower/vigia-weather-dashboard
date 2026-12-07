@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-animated.svg" alt="Vigia — Painel Meteorológico & Preparação Offline" width="100%" />
+  <img src="./assets/hero-v2.svg" alt="Vigia — Painel Meteorológico & Preparação Offline" width="100%" />
 </p>
 
 <p align="center">
@@ -15,6 +15,14 @@
 <br />
 
 Aplicação web instalável (**PWA**) para acompanhar avisos meteorológicos oficiais em Portugal, previsão horária, mapa interativo, interrupções programadas da rede elétrica e preparação pessoal para emergências — com funcionamento offline.
+
+<br />
+
+### Interface ao Vivo
+
+<p align="center">
+  <img src="./assets/screenshot-dashboard.png" alt="Vigia — Painel Meteorológico ao Vivo (Figueira da Foz · IPMA)" width="100%" />
+</p>
 
 <br />
 
